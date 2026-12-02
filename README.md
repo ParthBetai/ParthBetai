@@ -1,28 +1,7 @@
 <div align="center">
 
-<h3>parth@github:~$ git log --graph</h3>
+<img src="./profile.svg" width="100%" alt="Parth Betai: software developer and robotics engineer. ASCII portrait, neofetch-style profile details and a year of GitHub contributions, drawn as a blueprint sheet.">
 
-<img src="./contrib-heatmap.svg" width="860" alt="Parth Betai's GitHub contribution heatmap for the last year">
-
-<h3>parth@github:~$ neofetch</h3>
-
-<table>
-  <tr>
-    <td valign="top" width="370">
-      <img src="./parth-ascii.svg" width="370" alt="Animated ASCII portrait of Parth Betai">
-    </td>
-    <td valign="top" width="490">
-      <img src="./info-card.svg" width="490" alt="Parth Betai: software developer and robotics engineer, B.Tech CSE at Manipal University Jaipur. Java, Kotlin, C++, Python. 1st place Robotics at IIT Hyderabad.">
-    </td>
-  </tr>
-</table>
-
-<h3>parth@github:~$ ./contact</h3>
-
-<a href="https://parthcodz.ext.io">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/codewithparth">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:parthbetai007@gmail.com">Email</a>
-
-<br><br>
+<a href="https://parthcodz.ext.io"><img src="./assets/link-portfolio.svg" width="33.3%" alt="Portfolio: parthcodz.ext.io"></a><a href="https://linkedin.com/in/codewithparth"><img src="./assets/link-linkedin.svg" width="33.3%" alt="LinkedIn: codewithparth"></a><a href="mailto:parthbetai007@gmail.com"><img src="./assets/link-email.svg" width="33.3%" alt="Email Parth"></a>
 
 </div>
