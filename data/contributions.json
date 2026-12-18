@@ -1,9 +1,9 @@
 {
  "username": "ParthBetai",
- "fetched_at": "2026-12-17T13:15:13Z",
+ "fetched_at": "2026-12-18T12:53:47Z",
  "range": {
   "from": "2025-12-14",
-  "to": "2026-12-17"
+  "to": "2026-12-18"
  },
  "total": 235,
  "active_days": 46,
@@ -1871,6 +1871,11 @@
   },
   {
    "date": "2026-12-17",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-18",
    "count": 0,
    "level": 0
   }
